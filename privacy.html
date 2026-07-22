@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TG Audio Player — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+  }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.25rem; }
+  .updated { color: #6b7280; margin-top: 0; }
+  a { color: #7c3aed; }
+  li { margin-bottom: .4rem; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #6b7280; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="updated">TG Audio Player · Last updated: July 6, 2026</p>
+
+<h2>Overview</h2>
+<p>TG Audio Player lets you sign in to your own Telegram account and listen to
+audio content from the channels and chats you've already joined, using Telegram's
+official TDLib library. This policy describes exactly what data the app handles,
+matching the App Privacy details declared on its App Store listing.</p>
+
+<h2>Data we collect</h2>
+<p>Signing in and using the app requires sending the following to
+<strong>Telegram's servers</strong> — not to us; we do not operate any backend of
+our own:</p>
+<ul>
+  <li><strong>Phone number</strong> — used to authenticate your Telegram account.</li>
+  <li><strong>Account/user ID</strong> — Telegram's own identifier for your account, used to authenticate your session.</li>
+  <li><strong>Message content</strong> (captions, sender info) — retrieved from Telegram so the app can display your audio library.</li>
+  <li><strong>Audio data</strong> (voice messages, audio files) — retrieved from Telegram so the app can play them back.</li>
+</ul>
+<p>All four are linked to your Telegram identity, because that is inherent to how
+authentication and content retrieval work — we do not anonymize or de-identify
+this data. <strong>All four are used solely for app functionality</strong>: signing
+you in and letting you browse and play your own content. None of it is used for
+advertising, analytics, tracking or product personalization, and none of it is
+shared with data brokers or advertising networks.</p>
+
+<h2>What we don't do</h2>
+<ul>
+  <li><strong>No analytics or tracking.</strong> No analytics SDK, no advertising identifiers, no tracking of any kind — on our end or through any third-party partner.</li>
+  <li><strong>No advertising.</strong> No ads, no ad networks, no data sharing with ad partners.</li>
+  <li><strong>No server of our own.</strong> The app talks directly to Telegram's servers using your own account credentials.</li>
+</ul>
+
+<h2>Speech recognition</h2>
+<p>Voice messages without a title may be transcribed on-device using Apple's
+Speech framework to generate a short title. The app requires on-device
+transcription specifically and will not generate a title at all if on-device
+recognition isn't available on your device — audio is never sent to Apple's or
+anyone else's servers for this feature. Generated titles are cached locally on
+your device only.</p>
+
+<h2>Local storage</h2>
+<p>Playback positions, played status, downloaded audio and generated titles are
+stored locally on your device (in a local database and the device's file system)
+and are never transmitted anywhere. Diagnostic logs are also local-only and leave
+your device only if you explicitly choose to export and share them yourself.</p>
+
+<h2>Third-party services</h2>
+<ul>
+  <li><strong>Telegram (TDLib)</strong> — used for authentication and to access the
+  audio content you've chosen to listen to. Your use of Telegram itself is subject
+  to <a href="https://telegram.org/privacy">Telegram's own privacy policy</a>.</li>
+  <li><strong>Apple Speech Framework</strong> — used for on-device voice recognition
+  only, as described above. No data leaves your device through this feature.</li>
+</ul>
+
+<h2>Your choices</h2>
+<p>You can delete your locally cached data (downloads, generated titles, playback
+history) and sign out of your Telegram account at any time from the app's
+Diagnostics screen, which also removes the on-device session key. Deleting the app
+removes all locally stored data.</p>
+
+<h2>Contact</h2>
+<p>For questions about this privacy policy, contact Searcheva LLC at
+<a href="mailto:app@searcheva.org">app@searcheva.org</a>.</p>
+
+<h2>Changes</h2>
+<p>We may update this privacy policy from time to time. Changes will be reflected
+in the “Last updated” date above.</p>
+
+<footer>
+  © 2026 Searcheva LLC · <a href="index.html">Support</a> ·
+  An unofficial app, not affiliated with Telegram FZ-LLC.
+</footer>
+
+</body>
+</html>
