@@ -21,7 +21,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">TG Audio Player · Last updated: July 6, 2026</p>
+<p class="updated">TG Audio Player · Last updated: December 11, 2026</p>
 
 <h2>Overview</h2>
 <p>TG Audio Player lets you sign in to your own Telegram account and listen to
@@ -50,22 +50,62 @@ shared with data brokers or advertising networks.</p>
 <ul>
   <li><strong>No analytics or tracking.</strong> No analytics SDK, no advertising identifiers, no tracking of any kind — on our end or through any third-party partner.</li>
   <li><strong>No advertising.</strong> No ads, no ad networks, no data sharing with ad partners.</li>
-  <li><strong>No server of our own.</strong> The app talks directly to Telegram's servers using your own account credentials.</li>
+  <li><strong>No server of our own.</strong> The app talks directly to Telegram's servers using your own account credentials. The other network destinations are optional: if you use Enhanced transcription, the app downloads a speech model from a public model host (Hugging Face), a request that downloads a file and sends no audio, no message content and nothing identifying you; and if you turn on Save to iCloud, audio you choose to keep goes to your own iCloud Drive (below).</li>
 </ul>
 
 <h2>Speech recognition</h2>
-<p>Voice messages without a title may be transcribed on-device using Apple's
-Speech framework to generate a short title. The app requires on-device
-transcription specifically and will not generate a title at all if on-device
-recognition isn't available on your device — audio is never sent to Apple's or
-anyone else's servers for this feature. Generated titles are cached locally on
-your device only.</p>
+<p>Messages you choose to transcribe are transcribed in full, on-device, using
+Apple's Speech framework; untitled ones get a short title from what was said. The
+app requires on-device transcription specifically and will not generate a title at
+all if on-device recognition isn't available on your device — audio is never sent
+to Apple's or anyone else's servers for this feature. Generated titles are cached
+locally on your device only.</p>
+<p><strong>Enhanced transcription (optional, free).</strong> For languages Apple's
+built-in recognition doesn't handle well, the app uses Enhanced: an open-source
+speech model (Whisper) that runs on your device. On a device with enough memory,
+the app downloads it by itself once you transcribe in such a language — chosen in
+setup, in Settings, or for a chat or a message — and shows a note saying so. You
+can also tap to download it. It is a one-time download of about 465 MB (about
+1.6 GB if you choose the Large size) from a public model host (Hugging Face). Once
+downloaded it runs entirely on your device, the same as Apple's engine: your audio
+is never uploaded, and the download itself carries no audio or personal data. It
+is used only for the languages that need it. You can turn it off or delete it at
+any time in the app's Settings › Transcription; once you turn it off, the app
+doesn't download or turn it on again by itself.</p>
 
 <h2>Local storage</h2>
-<p>Playback positions, played status, downloaded audio and generated titles are
-stored locally on your device (in a local database and the device's file system)
-and are never transmitted anywhere. Diagnostic logs are also local-only and leave
-your device only if you explicitly choose to export and share them yourself.</p>
+<p>Playback positions, played status, downloaded audio, transcripts and generated
+titles are stored locally on your device (in a local database and the device's
+file system) and are never transmitted anywhere, except audio you choose to save
+to your own iCloud Drive and anything you choose to share (both below). Audio you
+only play is deleted from your device once it has played to the end; audio you
+keep with the Download button stays until you remove it. Diagnostic logs are also
+local-only and leave your device only if you explicitly choose to export and share
+them yourself.</p>
+
+<h2>iCloud Drive (optional)</h2>
+<p>If you turn on <strong>Save to iCloud</strong> in the app's Settings, audio you
+choose to keep — with the Download button, or with Save to iCloud Only from a
+message's menu — is copied into your own iCloud Drive, in the TG Audio Player
+folder, with a folder for each chat, using Apple's iCloud. Voice and video messages
+are converted on your device to audio the Files app can play (a video keeps only
+its sound). Nothing is saved there unless you choose to keep it. The files are
+stored in your iCloud account under Apple's terms: we have no access to them and no
+server of ours is involved. The app reads what is saved there to list it in your
+chats and in Settings › Saved in iCloud. You can open, move or delete the files in
+the app or in the Files app. Turning Save to iCloud off stops new saves; signing
+out of Telegram or deleting the app doesn't delete files already saved to iCloud
+Drive.</p>
+
+<h2>Sharing and Ask AI</h2>
+<p>A transcript or an audio file leaves the app only when you share it yourself:
+Share Transcript, Send Audio to Another App, or <strong>Ask AI</strong>. Ask AI
+opens the system share sheet with the transcript and a question in front of it
+(for example “Explain what the main topic is”), so you can send it to an AI app
+such as Claude or ChatGPT, or anywhere else. Nothing is sent until you pick an app
+there, and it goes only to the app you pick, whose own privacy policy then applies.
+The app never sends a transcript anywhere by itself, and the question you choose is
+stored only on your device.</p>
 
 <h2>Third-party services</h2>
 <ul>
@@ -74,13 +114,20 @@ your device only if you explicitly choose to export and share them yourself.</p>
   to <a href="https://telegram.org/privacy">Telegram's own privacy policy</a>.</li>
   <li><strong>Apple Speech Framework</strong> — used for on-device voice recognition
   only, as described above. No data leaves your device through this feature.</li>
+  <li><strong>Apple iCloud Drive</strong> — only if you turn on Save to iCloud, to
+  store the audio you choose to keep in your own iCloud account, as described
+  above.</li>
+  <li><strong>Hugging Face</strong> — only if you use Enhanced transcription, to
+  download the speech model file, as described above. No audio or personal data is
+  sent.</li>
 </ul>
 
 <h2>Your choices</h2>
 <p>You can delete your locally cached data (downloads, generated titles, playback
-history) and sign out of your Telegram account at any time from the app's
-Diagnostics screen, which also removes the on-device session key. Deleting the app
-removes all locally stored data.</p>
+history) and sign out of your Telegram account at any time from the app's Settings
+screen; signing out also removes the on-device session key. Deleting the app
+removes all locally stored data. Audio you saved to iCloud Drive stays there until
+you delete it, in the app or in the Files app.</p>
 
 <h2>Contact</h2>
 <p>For questions about this privacy policy, contact Searcheva LLC at
